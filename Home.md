@@ -4,8 +4,10 @@ This tool is from a and for Allen & Heath dlive fans. I like prepping shows offl
 
 Planned Features for the near future
 - Midi port is selectable in the GUI (planned for 1.4.x, coming soon)
-- Read back the dlive parameters (name, color and phantom) (planned for 1.5.x)
-- Export excel sheets (planned for 1.5.x)
+- Logging (planned for 1.5.x)
+- Progress bar (planned for 1.5.x)
+- Read back the dlive parameters (name, color and phantom) 
+- Export excel sheets 
 - Binary standalone executable for Windows
 - Create REAPER session from the channellist for Virtual Soundcheck
 - HPF Filter support
