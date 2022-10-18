@@ -6,6 +6,7 @@ Planned Features for the near future
 - Midi port is selectable in the GUI (planned for 1.4.x, coming soon)
 - Read back the dlive parameters (name, color and phantom) (planned for 1.5.x)
 - Export excel sheets (planned for 1.5.x)
+- Binary standalone executable for Windows
 - Create REAPER session from the channellist for Virtual Soundcheck
 - HPF Filter support
 - Fader level support
