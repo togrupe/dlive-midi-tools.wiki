@@ -8,9 +8,9 @@ Planned Features for the near future
 - Progress bar (planned for 1.5.x)
 - Read back the dlive parameters (name, color and phantom) 
 - Export excel sheets 
-- Binary standalone executable for Windows
+- Binary standalone executable for Windows/MacOS
 - Create REAPER session from the channellist for Virtual Soundcheck
 - HPF Filter support
-- Fader level support
-- Mute Support
+- Fader Level support
+- Mute support
 - DCA Assignment Support
