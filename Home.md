@@ -4,6 +4,7 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 Planned features for the near future
 
+- Support DX Extenders (planned for 1.6.x)
 - HPF Filter support (planned for 1.6.x)
 - PAD support (planned for 1.6.x)
 - Binary standalone executable for Windows/MacOS 
