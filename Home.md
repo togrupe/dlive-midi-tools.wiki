@@ -4,11 +4,11 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 Planned features for the near future
 
-Planned for for v1.6.x
+v1.6.x
 - xlsx Format support
 - color support in excelsheet
 
-Planned for v2.0.x
+v2.0.x
 - Support DX Extenders
 - HPF Filter support
 - PAD support
@@ -16,7 +16,7 @@ Planned for v2.0.x
 - Mute support
 - DCA Assignment Support
 
-Additionally planned (no release assigned)
+Additionally planned (not yet assigned)
 - Binary standalone executable for Windows/MacOS (planned for 2.0.x)
 - Read back the dlive console parameters (name, color and phantom) 
 - Export excel sheets 
