@@ -15,9 +15,10 @@ v2.0.x
 - Fader Level support
 - Mute support
 - DCA Assignment Support
+- Binary standalone executable for Windows/MacOS
 
 Additionally planned (not yet assigned)
-- Binary standalone executable for Windows/MacOS (planned for 2.0.x)
+
 - Read back the dlive console parameters (name, color and phantom) 
 - Export excel sheets 
 - Create REAPER Recording Session Template from the channellist for Virtual Soundcheck
