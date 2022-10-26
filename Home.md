@@ -19,10 +19,9 @@ v2.0.x
 
 Additionally planned (not yet assigned)
 
-- Read back the dlive console parameters (name, color and phantom) 
+- Read back the dlive console parameters
 - Export excel sheets 
-- Create REAPER Recording Session Template from the channellist for Virtual Soundcheck
-
+- Generate Reaper Recording Session Template from channel list for Virtual Soundcheck
 
 Features implemented:
 - Logging (1.5.x)
