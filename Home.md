@@ -4,16 +4,24 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 Planned features for the near future
 
-- Support DX Extenders (planned for 1.6.x)
-- HPF Filter support (planned for 1.6.x)
-- PAD support (planned for 1.6.x)
-- Binary standalone executable for Windows/MacOS 
-- Read back the dlive console parameters (name, color and phantom) 
-- Export excel sheets 
-- Create REAPER Recording Session Template from the channellist for Virtual Soundcheck
+Planned for for v1.6.x
+- xlsx Format support
+- color support in excelsheet
+
+Planned for v2.0.x
+- Support DX Extenders
+- HPF Filter support
+- PAD support
 - Fader Level support
 - Mute support
 - DCA Assignment Support
+
+Additionally planned (no release assigned)
+- Binary standalone executable for Windows/MacOS (planned for 2.0.x)
+- Read back the dlive console parameters (name, color and phantom) 
+- Export excel sheets 
+- Create REAPER Recording Session Template from the channellist for Virtual Soundcheck
+
 
 Features implemented:
 - Logging (1.5.x)
