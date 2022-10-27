@@ -4,10 +4,6 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 Planned features for the near future
 
-v1.6.x
-- xlsx Format support
-- color support in excelsheet
-
 v2.0.x
 - Support DX Extenders
 - HPF Filter support
@@ -24,5 +20,7 @@ Additionally planned (not yet assigned)
 - Generate Reaper Recording Session Template from channel list for Virtual Soundcheck
 
 Features implemented:
-- Logging (1.5.x)
-- Progress bar (1.5.x)
+- Logging (v1.5.x)
+- Progress bar (v1.5.x)
+- xlsx Format support (v1.6.x)
+- color support in excelsheet (v1.6.x)
