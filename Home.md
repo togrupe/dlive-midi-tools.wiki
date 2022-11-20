@@ -5,7 +5,7 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 Planned features for the near future
 
 v2.0.x
-- Support DX Extenders
+- Support DX Expanders
 - HPF Filter support
 - PAD support
 - Fader Level support
