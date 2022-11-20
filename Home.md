@@ -12,12 +12,12 @@ v2.0.x
 - Mute support
 - DCA Assignment Support
 - Binary standalone executable for Windows/MacOS
+- Create Reaper Recording Session Template from channel list for Virtual Soundcheck
 
 Additionally planned (not yet assigned)
-
 - Read back the dlive console parameters
 - Export excel sheets 
-- Generate Reaper Recording Session Template from channel list for Virtual Soundcheck
+
 
 Features implemented:
 - Logging (v1.5.x)
