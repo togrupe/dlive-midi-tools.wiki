@@ -10,7 +10,7 @@ v2.0.x
 - PAD support
 - Fader Level support
 - Mute support
-- DCA Assignment Support
+- DCA Support
 - Binary standalone executable for Windows/MacOS
 - Create Reaper Recording Session Template from channel list for Virtual Soundcheck
 
