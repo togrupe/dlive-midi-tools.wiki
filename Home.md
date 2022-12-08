@@ -17,7 +17,7 @@ v2.0.x
 Additionally planned (not yet assigned)
 - Read back the dlive console parameters
 - Export excel sheets 
-- Write Reaper session from the current console settings
+- Write Reaper session from current console settings
 - Write Dante Naming config files
 
 
