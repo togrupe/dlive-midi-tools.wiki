@@ -11,13 +11,15 @@ v2.0.x
 - Binary standalone executable for Windows/MacOS
 - Create Reaper Recording Session Template from channel list for Virtual Soundcheck
 
+v2.1.x
+- Read back the dlive console parameters
+- Export excel sheets
+- Write Reaper session from current console settings 
+
 Additionally planned (not yet assigned)
 - HPF Filter support
 - Fader Level support
 - DCA Support
-- Read back the dlive console parameters
-- Export excel sheets 
-- Write Reaper session from current console settings
 - Write Dante Naming config files
 
 
