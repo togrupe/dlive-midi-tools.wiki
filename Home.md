@@ -6,15 +6,15 @@ Planned features for the near future
 
 v2.0.x
 - Support DX Expanders
-- HPF Filter support
 - PAD support
-- Fader Level support
 - Mute support
-- DCA Support
 - Binary standalone executable for Windows/MacOS
 - Create Reaper Recording Session Template from channel list for Virtual Soundcheck
 
 Additionally planned (not yet assigned)
+- HPF Filter support
+- Fader Level support
+- DCA Support
 - Read back the dlive console parameters
 - Export excel sheets 
 - Write Reaper session from current console settings
