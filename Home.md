@@ -18,12 +18,14 @@ Additionally planned (not yet assigned)
 
 
 Features implemented:
+
 v2.0.x
 - Support DX Expanders
 - PAD support
 - Mute support
 - Create Reaper Recording Session Template from channel list for Virtual Soundcheck
 
+older releases
 - Logging (v1.5.x)
 - Progress bar (v1.5.x)
 - xlsx Format support (v1.6.x)
