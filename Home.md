@@ -4,14 +4,8 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 Planned features for the near future
 
-v2.0.x
-- Support DX Expanders
-- PAD support
-- Mute support
-- Binary standalone executable for Windows/MacOS
-- Create Reaper Recording Session Template from channel list for Virtual Soundcheck
-
 v2.1.x
+- Binary standalone executable for Windows/MacOS
 - Read back the dlive console parameters
 - Export excel sheets
 - Write Reaper session from current console settings 
@@ -24,6 +18,12 @@ Additionally planned (not yet assigned)
 
 
 Features implemented:
+v2.0.x
+- Support DX Expanders
+- PAD support
+- Mute support
+- Create Reaper Recording Session Template from channel list for Virtual Soundcheck
+
 - Logging (v1.5.x)
 - Progress bar (v1.5.x)
 - xlsx Format support (v1.6.x)
