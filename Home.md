@@ -19,7 +19,10 @@ Additionally planned (not yet assigned)
 
 Features implemented:
 
-v2.0.x
+v2.0.1
+- Main Output Patching removed
+
+v2.0.0
 - Support DX Expanders
 - PAD support
 - Mute support
