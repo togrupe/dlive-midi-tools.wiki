@@ -5,6 +5,7 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 Planned features for the near future
 
 v2.1.x
+- Write Option to dlive
 - Binary standalone executable for Windows/MacOS
 - Read back the dlive console parameters
 - Export excel sheets
