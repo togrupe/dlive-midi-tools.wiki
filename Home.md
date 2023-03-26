@@ -7,15 +7,16 @@ Planned features for the near future
 v2.1.x
 - Write Option to dlive
 - Binary standalone executable for Windows/MacOS
-- Read back the dlive console parameters
-- Export excel sheets
 - Write Reaper session from current console settings 
+- Message added when unsupported characters are given
 
 Additionally planned (not yet assigned)
 - HPF Filter support
 - Fader Level support
 - DCA Support
 - Write Dante Naming config files
+- Read back the dlive console parameters
+- Export excel sheets
 
 
 Features implemented:
