@@ -6,8 +6,6 @@ Planned features for the near future
 
 v2.1.x
 - Write Option to dlive
-- Binary standalone executable for Windows/MacOS
-- Write Reaper session from current console settings 
 - Message added when unsupported characters are given
 
 Additionally planned (not yet assigned)
@@ -15,6 +13,7 @@ Additionally planned (not yet assigned)
 - Fader Level support
 - DCA Support
 - Write Dante Naming config files
+- Write Reaper session from current console settings
 - Read back the dlive console parameters
 - Export excel sheets
 
@@ -29,6 +28,7 @@ v2.0.0
 - PAD support
 - Mute support
 - Create Reaper Recording Session Template from channel list for Virtual Soundcheck
+- Binary standalone executable for Windows/MacOS
 
 older releases
 - Logging (v1.5.x)
