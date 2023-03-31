@@ -4,10 +4,6 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 Planned features for the near future
 
-v2.1.x
-- Write Option to dlive
-- Message added when unsupported characters are given
-
 Additionally planned (not yet assigned)
 - HPF Filter support
 - Fader Level support
@@ -19,6 +15,12 @@ Additionally planned (not yet assigned)
 
 
 Features implemented:
+
+v2.1.x
+- Write option to dlive
+- Create Only Reaper Session option added
+- Writing to Director testet
+- Message added when unsupported characters are given
 
 v2.0.1
 - Main Output Patching removed
