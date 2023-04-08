@@ -5,6 +5,7 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 Planned features for the near future
 
 Additionally planned (not yet assigned)
+- Gain support
 - HPF Filter support
 - Fader Level support
 - DCA Support
