@@ -25,7 +25,7 @@ v2.1.x
 - Message added when unsupported characters are given
 
 v2.0.1
-- Main Output Patching removed
+- Main Output Patching in Reaper template removed
 
 v2.0.0
 - Support DX Expanders
