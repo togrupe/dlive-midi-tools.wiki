@@ -6,9 +6,9 @@ Planned features for the near future
 
 Additionally planned (not yet assigned)
 - Avantis Support
-- Gain support
-- HPF Filter support
-- Fader Level support
+- Gain Support
+- HPF Filter Support
+- Fader Level Support
 - DCA Support
 - Write Dante Naming config files
 - Write Reaper session from current console settings
