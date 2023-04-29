@@ -5,7 +5,6 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 Planned features for the near future
 
 Additionally planned (not yet assigned)
-- Avantis Support
 - Gain Support
 - HPF Filter Support
 - Fader Level Support
@@ -17,6 +16,13 @@ Additionally planned (not yet assigned)
 
 
 Features implemented:
+
+v2.2.x
+- Avantis Support
+- Recording & Record Arm introduced
+- Connection data persistence added
+- Logging improved
+- Reaper template target directory improved
 
 v2.1.x
 - Write option to dlive
