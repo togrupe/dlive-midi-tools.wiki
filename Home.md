@@ -4,11 +4,13 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 Planned features for the near future
 
-Additionally planned (not yet assigned)
+2.3.x
 - Gain Support
 - HPF Filter Support
 - Fader Level Support
 - DCA Support
+
+Additionally planned (not yet assigned)
 - Write Dante Naming config files
 - Write Reaper session from current console settings
 - Read back the dlive console parameters
