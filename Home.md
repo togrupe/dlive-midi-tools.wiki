@@ -9,6 +9,7 @@ Planned features for the near future
 - HPF Filter Support
 - Fader Level Support
 - DCA Support
+- Mute Groups
 
 Additionally planned (not yet assigned)
 - Write Dante Naming config files
