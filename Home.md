@@ -12,6 +12,7 @@ Planned features for the near future
 - Mute Groups
 
 Additionally planned (not yet assigned)
+- Commandline Mode
 - Write Dante Naming config files
 - Write Reaper session from current console settings
 - Read back the dlive console parameters
