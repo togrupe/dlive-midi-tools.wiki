@@ -4,13 +4,6 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 Planned features for the near future
 
-2.3.x
-- Gain Support
-- HPF Filter Support
-- Fader Level Support
-- DCA Support
-- Mute Groups
-
 Additionally planned (not yet assigned)
 - Commandline Mode
 - Write Dante Naming config files
@@ -20,6 +13,13 @@ Additionally planned (not yet assigned)
 
 
 Features implemented:
+
+2.3.x
+- Gain Support
+- HPF Filter Support
+- Fader Level Support
+- DCA Support
+- Mute Groups
 
 v2.2.x
 - Avantis Support
