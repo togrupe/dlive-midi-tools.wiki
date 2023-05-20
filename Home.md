@@ -9,7 +9,7 @@ Additionally planned (not yet assigned)
 - Write Dante Naming config files
 - Write Reaper session from current console settings
 - Read back the dlive console parameters
-- Export excel sheets
+- Export spreadsheets
 
 
 Features implemented:
