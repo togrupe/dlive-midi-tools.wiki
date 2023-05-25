@@ -9,6 +9,7 @@ Additionally planned (not yet assigned)
 - Naming of Groups
 - Naming of Auxes
 - Naming of Matrices
+- Naming of FX Send & Returns
 - Commandline Mode
 - Write Dante Naming config files
 - Write Reaper session from current console settings
