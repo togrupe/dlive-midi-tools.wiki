@@ -5,6 +5,10 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 Planned features for the near future
 
 Additionally planned (not yet assigned)
+- Naming of DCAs
+- Naming of Groups
+- Naming of Auxes
+- Naming of Matrices
 - Commandline Mode
 - Write Dante Naming config files
 - Write Reaper session from current console settings
