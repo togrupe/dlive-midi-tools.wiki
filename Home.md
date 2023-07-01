@@ -2,22 +2,22 @@ Welcome to the dlive-midi-tools wiki!
 
 This tool is from a and for Allen & Heath dLive fans. I like prepping shows offline. The director software is awesome. But a channel list editor would be very nice. Having this in mind I started to study the midi/tcp document for dlive systems and saw the possibility to write and read names, colors and phantom power. Especially in Multi Console situations for example with FOH, Monitor, Streaming or Recording setups it would be nice to have a list and a tool available that can sync the dlive channels from a single source. The idea for this project was born. 
 
-Planned features for the near future
+Additionally planned (not yet assigned)
+- Write Reaper session from current console settings
+- Read back the dlive console parameters
+- Export spreadsheets
+- Commandline Mode
+- Write Dante Naming config files
+
+
+Features implemented:
+
+2.4.x
 - Naming & Coloring of DCAs
 - Naming & Coloring of Groups
 - Naming & Coloring of Auxes
 - Naming & Coloring of Matrices
 - Naming & Coloring of FX Send & Returns
-
-Additionally planned (not yet assigned)
-- Commandline Mode
-- Write Dante Naming config files
-- Write Reaper session from current console settings
-- Read back the dlive console parameters
-- Export spreadsheets
-
-
-Features implemented:
 
 2.3.x
 - Gain Support
