@@ -4,6 +4,7 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 Additionally planned (not yet assigned)
 - Bypass feature for sockets and channels (e.g. bypass mute for ch1)
+- Option to disable the default track numbering
 - Theatre DCA Suppport
 - Tracks Live Support
 - Write Reaper session from current console settings
