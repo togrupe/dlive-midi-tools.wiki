@@ -7,6 +7,7 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 |----------------|----|
 |Feedback        |https://discord.gg/4FKx4wgC|
 |Bug Tracking    |https://discord.gg/sAZbthr2|
+|Feature Suggestion|https://discord.gg/tMEHJHWC|
 
 
 
