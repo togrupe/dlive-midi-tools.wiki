@@ -3,15 +3,6 @@ Welcome to the dlive-midi-tools wiki!
 This tool is from a and for Allen & Heath dLive fans. I like prepping shows offline. The director software is awesome. But a channel list editor would be very nice. Having this in mind I started to study the midi/tcp document for dlive systems and saw the possibility to write and read names, colors and phantom power. Especially in Multi Console situations for example with FOH, Monitor, Streaming or Recording setups it would be nice to have a list and a tool available that can sync the dlive channels from a single source. The idea for this project was born. 
 
 
-|Available Discord Channels|Link|
-|----------------|----|
-|Feedback        |https://discord.gg/4FKx4wgC|
-|Bug Tracking    |https://discord.gg/sAZbthr2|
-|Feature Suggestion|https://discord.gg/tMEHJHWC|
-
-
-
-
 Additionally planned (not yet assigned)
 - Bypass feature for sockets and channels (e.g. bypass mute for ch1)
 - Option to disable the default track numbering
