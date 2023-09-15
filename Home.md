@@ -4,10 +4,6 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 
 Additionally planned (not yet assigned)
-- Bypass feature for sockets and channels (e.g. bypass mute for ch1)
-- Option to disable the default track numbering
-- Option for custom prefix in reaper templates
-- Option for master recording
 - Theatre DCA Suppport
 - Tracks Live Support
 - Write Reaper session from current console settings
@@ -16,8 +12,14 @@ Additionally planned (not yet assigned)
 - Commandline Mode
 - Write Dante Naming config files
 
-
 Features implemented:
+
+2.5.x
+- Bypass feature for sockets and channels (e.g. bypass mute for ch1)
+- Option to disable the default track numbering
+- Option for custom prefix in reaper templates
+- Option for master recording
+
 
 2.4.x
 - Naming & Coloring of DCAs
