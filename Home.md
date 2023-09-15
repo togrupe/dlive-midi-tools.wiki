@@ -16,9 +16,9 @@ Features implemented:
 
 2.5.x
 - Bypass feature for sockets and channels (e.g. bypass mute for ch1)
-- Option to disable the default track numbering
-- Option for custom prefix in reaper templates
-- Option for master recording
+- Option to disable the default track numbering in Reaper templates
+- Option for custom prefix in Reaper templates
+- Option for master recording in Reaper templates
 
 
 2.4.x
