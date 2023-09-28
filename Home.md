@@ -4,8 +4,9 @@ This tool is from a and for Allen & Heath dLive fans. I like prepping shows offl
 
 
 Additionally planned (not yet assigned)
-- Theatre DCA Suppport
+- Channel to Main Mix Assignments
 - Tracks Live Support
+- Theatre DCA Suppport
 - Write Reaper session from current console settings
 - Read back the dlive console parameters
 - Export spreadsheets
