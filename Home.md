@@ -2,10 +2,7 @@ Welcome to the dlive-midi-tools wiki!
 
 This tool is from a and for Allen & Heath dLive fans. I like prepping shows offline. The director software is awesome. But a channel list editor would be very nice. Having this in mind I started to study the midi/tcp document for dlive systems and saw the possibility to write and read names, colors and phantom power. Especially in Multi Console situations for example with FOH, Monitor, Streaming or Recording setups it would be nice to have a list and a tool available that can sync the dlive channels from a single source. The idea for this project was born. 
 
-
 Additionally planned (not yet assigned)
-- Channel to Main Mix Assignments
-- Tracks Live Support
 - Theatre DCA Suppport
 - Write Reaper session from current console settings
 - Read back the dlive console parameters
@@ -15,12 +12,17 @@ Additionally planned (not yet assigned)
 
 Features implemented:
 
+2.6.x
+- Tracks Live Support (Template Generation)
+- Possibility to disable track coloring
+- Channel to Main Mix Assignments
+- Bypass feature for DCAs and Mute Groups added
+
 2.5.x
 - Bypass feature for sockets and channels (e.g. bypass mute for ch1)
 - Option to disable the default track numbering in Reaper templates
 - Option for custom prefix in Reaper templates
 - Option for master recording in Reaper templates
-
 
 2.4.x
 - Naming & Coloring of DCAs
