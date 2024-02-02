@@ -15,7 +15,7 @@ Additionally planned (not yet assigned)
 Features implemented:
 
 2.7.x
-- Write Reaper session from current console settings
+- Write DAW Session(s) from current console settings
 
 2.6.x
 - Tracks Live Support (Template Generation)
