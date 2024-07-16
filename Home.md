@@ -15,6 +15,9 @@ Additionally planned (not yet assigned)
 
 Features implemented:
 
+2.8.x
+- dLive Director CSV Support for V2.00
+
 2.7.x
 - Write DAW Session(s) from current console settings
 
