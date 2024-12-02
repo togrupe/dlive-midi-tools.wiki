@@ -34,7 +34,7 @@ Features implemented:
 - Option for master recording in Reaper templates
 
 2.4.x
-Naming & Coloring of..
+- Naming & Coloring of..
 * DCAs
 * Groups
 * Auxes
