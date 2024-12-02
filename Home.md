@@ -34,11 +34,12 @@ Features implemented:
 - Option for master recording in Reaper templates
 
 2.4.x
-- Naming & Coloring of DCAs
-- Naming & Coloring of Groups
-- Naming & Coloring of Auxes
-- Naming & Coloring of Matrices
-- Naming & Coloring of FX Send & Returns
+Naming & Coloring of..
+* DCAs
+* Groups
+* Auxes
+* Matrices
+* FX Send & Returns
 
 2.3.x
 - Gain Support
