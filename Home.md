@@ -4,7 +4,6 @@ This tool is from and for Allen & Heath dLive fans. I like prepping shows offlin
 
 Additionally planned (not yet assigned)
 
-- Console to Console
 - Print current channels
 - Nuendo 3 Support
 - Theatre DCA Support
