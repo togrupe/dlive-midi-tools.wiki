@@ -14,6 +14,9 @@ Additionally planned (not yet assigned)
 
 Features implemented:
 
+2.9.x
+- UFX Name & Color Support
+
 2.8.x
 - dLive Director CSV Support for V2.00
 
