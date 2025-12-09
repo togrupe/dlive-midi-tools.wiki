@@ -14,6 +14,10 @@ Additionally planned (not yet assigned)
 
 Features implemented:
 
+2.10.x
+- Enabled flag introduced
+
+
 2.9.x
 - UFX Name & Color Support
 
