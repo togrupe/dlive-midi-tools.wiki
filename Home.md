@@ -4,8 +4,8 @@ This tool is from and for Allen & Heath dLive fans. I like prepping shows offlin
 
 Additionally planned (not yet assigned)
 
+- Group Routing
 - Print current channels
-- Nuendo 3 Support
 - Theatre DCA Support
 - Read back the dlive console parameters
 - Export spreadsheets
