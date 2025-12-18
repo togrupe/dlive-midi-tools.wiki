@@ -4,7 +4,7 @@ This tool is from and for Allen & Heath dLive fans. I like prepping shows offlin
 
 Additionally planned (not yet assigned)
 
-- Group Routing
+- Channel to Group Routing
 - Print current channels
 - Theatre DCA Support
 - Read back the dlive console parameters
