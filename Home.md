@@ -14,6 +14,9 @@ Additionally planned (not yet assigned)
 
 Features implemented:
 
+2.11.x
+- Input To Group Routing
+
 2.10.x
 - Enabled flag introduced
 
