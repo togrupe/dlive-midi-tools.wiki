@@ -4,7 +4,6 @@ This tool is from and for Allen & Heath dLive fans. I like prepping shows offlin
 
 Additionally planned (not yet assigned)
 
-- Print current channels
 - Theatre DCA Support
 - Read back the dlive console parameters
 - Export spreadsheets
@@ -12,6 +11,15 @@ Additionally planned (not yet assigned)
 - Write Dante Naming config files
 
 Features implemented:
+
+2.13.x
+- Extended consoles support (via Mixing Station)
+- PDF Export / Print Channels
+
+2.12.x
+- new UI Design
+- Spreadsheet / Input validator
+- dark/light mode
 
 2.11.x
 - Input to Group Routing
