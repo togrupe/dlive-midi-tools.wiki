@@ -9,9 +9,11 @@ Additionally planned (not yet assigned)
 - Read back the dlive console parameters
 - Export spreadsheets
 - Commandline Mode
-- Write Dante Naming config files
 
 Features implemented:
+
+2.14.x
+- Write Dante Naming config files
 
 2.13.x
 - Extended consoles support (via Mixing Station)
